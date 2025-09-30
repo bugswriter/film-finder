@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kawaii Downloader 🌸</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Kawaii Downloader 🌸</h1>
+            <p>Your friendly little media finder!</p>
+        </header>
+        <main>
+            <form id="search-form">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="e.g., spirited away 2001" required>
+                    <button type="submit">Search 💖</button>
+                </div>
+            </form>
+
+            <div id="status-area" class="hidden">
+                <div class="loader"></div>
+                <p id="status-text">Thinking...</p>
+            </div>
+
+            <!-- THIS IS THE UPDATED SECTION THAT FIXES THE ERROR -->
+            <div id="result-area" class="hidden">
+                <p id="assistant-message"></p>
+                <div class="magnet-container">
+                    <!-- This input field is what the JavaScript was looking for -->
+                    <input type="text" id="magnet-link-input" readonly placeholder="Magnet link will appear here...">
+                    <button id="copy-btn">Copy 📋</button>
+                </div>
+                <div class="confirmation-buttons">
+                    <button id="cancel-btn">Clear & Search Again 🔄</button>
+                </div>
+            </div>
+            <!-- END OF UPDATED SECTION -->
+
+            <div id="final-message-area" class="hidden">
+                <p id="final-message"></p>
+            </div>
+        </main>
+    </div>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

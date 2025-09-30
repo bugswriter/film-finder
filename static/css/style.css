@@ -1,0 +1,226 @@
+:root {
+    --bg-color: #fdf0f5;
+    --main-color: #f7d2e3;
+    --accent-color: #f5a8c9;
+    --text-color: #5c3b4d;
+    --button-bg: #ff8fab;
+    --button-hover: #ff749a;
+    --success-color: #a0e7e5;
+    --error-color: #f7a8a8;
+}
+
+body {
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+header h1 {
+    color: var(--accent-color);
+    margin-top: 0;
+}
+
+header p {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+.preferences {
+    border: 2px dashed var(--main-color);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.preferences legend {
+    font-weight: 700;
+    font-size: 1.2em;
+    color: var(--accent-color);
+    padding: 0 10px;
+}
+
+.pref-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.pref-group > label {
+    font-weight: 500;
+    width: 80px;
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.radio-group label, .checkbox-group label {
+    background-color: var(--bg-color);
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    display: none;
+}
+
+input[type="radio"]:checked + label,
+input[type="checkbox"]:checked + label {
+    background-color: var(--accent-color);
+    color: white;
+    font-weight: 500;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#search-input {
+    flex-grow: 1;
+    border: 2px solid var(--main-color);
+    border-radius: 30px;
+    padding: 15px 20px;
+    font-size: 1em;
+    font-family: inherit;
+    outline: none;
+}
+
+#search-input:focus {
+    border-color: var(--accent-color);
+}
+
+button {
+    background-color: var(--button-bg);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: var(--button-hover);
+}
+
+.hidden {
+    display: none !important;
+}
+
+#status-area {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#status-text {
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+#result-area, #final-message-area {
+    margin-top: 30px;
+    background: var(--bg-color);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+#final-message-area.success { background-color: var(--success-color); }
+#final-message-area.error { background-color: var(--error-color); }
+
+#assistant-message {
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.confirmation-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#cancel-btn {
+    background-color: #ddd;
+    color: #555;
+}
+#cancel-btn:hover {
+    background-color: #ccc;
+}
+
+/* Loader Animation */
+.loader {
+    border: 5px solid var(--main-color);
+    border-top: 5px solid var(--accent-color);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* --- NEW STYLES for Magnet Link --- */
+.magnet-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#magnet-link-input {
+    flex-grow: 1;
+    border: 2px solid var(--main-color);
+    border-radius: 30px;
+    padding: 10px 15px;
+    font-size: 0.9em;
+    font-family: monospace; /* Makes magnet links easier to read */
+    background-color: #fff;
+    color: var(--text-color);
+    outline: none;
+}
+
+#copy-btn {
+    flex-shrink: 0; /* Prevent the button from shrinking */
+    padding: 10px 20px;
+}
+
+#cancel-btn {
+    background-color: #ddd;
+    color: #555;
+}
+#cancel-btn:hover {
+    background-color: #ccc;
+}

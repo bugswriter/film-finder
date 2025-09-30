@@ -1,0 +1,56 @@
+# --- Secrets and Environment ---
+# Ignore environment variables and secrets. The .env.example should be committed instead.
+.env
+.env.*
+service_account.json
+
+# --- Virtual Environment ---
+# Ignore the virtual environment folder.
+env/
+.venv/
+venv/
+ENV/
+
+# --- Project-Specific Generated Folders ---
+# These folders are created by the app at runtime and contain user data or temporary files.
+# NEVER commit user-uploaded content or temporary data.
+database.db
+instance/
+uploads/
+temp_files/
+mock_api_uploads/
+
+# --- Python & Dependencies ---
+# Ignore Python bytecode, caches, and distribution files.
+__pycache__/
+*.py[cod]
+*.pyo
+.cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+htmlcov/
+
+# --- IDE and Editor Configuration ---
+# Ignore settings for popular editors like VSCode and JetBrains.
+.vscode/
+.idea/
+
+# --- OS-generated files ---
+# Ignore metadata files created by macOS and Windows.
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+# Ignore log files.
+*.log
+*.out
+*.err
+
+# --- Other ---
+# Ignore SQLite database files in general
+*.db
+*.sqlite3
